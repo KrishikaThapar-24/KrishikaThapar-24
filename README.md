@@ -4,10 +4,10 @@
 
 <br/><br/>
 
-<!-- Info badges: edit the email -->
+
 ![Degree](https://img.shields.io/badge/Degree-B.Tech%20Computer%20Science%20%26%20Engineering-5b21b6?style=flat-square&logo=academia&logoColor=white)
 ![Location](https://img.shields.io/badge/Location-India-5b21b6?style=flat-square&logo=googlemaps&logoColor=white)
-![Email](https://img.shields.io/badge/Email-your.email%40gmail.com-5b21b6?style=flat-square&logo=gmail&logoColor=white)
+![Email](https://img.shields.io/badge/Email-krishikathapar2201@gmail.com-5b21b6?style=flat-square&logo=gmail&logoColor=white)
 
 <!-- Social buttons: replace the placeholder links -->
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-7e22ce?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/krishika-thapar-191672361)
