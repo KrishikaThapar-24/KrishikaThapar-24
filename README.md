@@ -19,8 +19,8 @@
 
 <br/>
 
-<!-- Portfolio button: replace the link -->
-<a href="https://YOUR-PORTFOLIO-URL.vercel.app">
+
+<a href="https://portfolio-sable-xi-89.vercel.app/">
   <img src="https://img.shields.io/badge/%E2%9A%A1%20LIVE%20SHOWCASE-PORTFOLIO%20%F0%9F%9A%80-000000?style=for-the-badge&labelColor=555555" alt="Portfolio" />
 </a>
 
@@ -46,7 +46,7 @@ I'm a Computer Science student at **Maharaja Surajmal Institute of Technology** 
 
 ## 🛠️ Tech Stack
 
-<!-- Edit the icon lists to match what you actually use. Icon names: https://skillicons.dev -->
+
 <table>
 <tr>
 <td width="58%" valign="top">
@@ -76,7 +76,7 @@ I'm a Computer Science student at **Maharaja Surajmal Institute of Technology** 
 
 ## 🧠 AI/ML Expertise
 
-<!-- Set the Proficiency column to your honest level -->
+
 | Domain | Proficiency | Details |
 |---|---|---|
 | **LLMs & Generative AI** | Intermediate | Red teaming of LLMs at Bynd, and retrieval-backed assistants built on embeddings and FastAPI. |
@@ -153,16 +153,6 @@ I'm a Computer Science student at **Maharaja Surajmal Institute of Technology** 
 - ![Provider](https://img.shields.io/badge/Provider-Certificate%20Name-7e22ce?style=flat-square)
 
 -->
-
----
-
-## 💻 Current Focus
-
-<div align="center">
-<img src="./terminal-focus.svg" alt="Current focus" width="90%" />
-</div>
-
----
 
 <h3 align="center">Thought of the Day 💭</h3>
 
