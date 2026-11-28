@@ -7,7 +7,7 @@
 <!-- Info badges: edit the email -->
 ![Degree](https://img.shields.io/badge/Degree-B.Tech%20Computer%20Science%20%26%20Engineering-5b21b6?style=flat-square&logo=academia&logoColor=white)
 ![Location](https://img.shields.io/badge/Location-India-5b21b6?style=flat-square&logo=googlemaps&logoColor=white)
-![Email](https://img.shields.io/badge/Email-your.email%40gmail.com-5b21b6?style=flat-square&logo=gmail&logoColor=white)
+![Email](https://img.shields.io/badge/Email-krishikathapar2201@gmail.com-5b21b6?style=flat-square&logo=gmail&logoColor=white)
 
 <!-- Social buttons: replace the placeholder links -->
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-7e22ce?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/krishika-thapar-191672361)
@@ -19,8 +19,8 @@
 
 <br/>
 
-<!-- Portfolio button: replace the link -->
-<a href="https://YOUR-PORTFOLIO-URL.vercel.app">
+
+<a href="https://portfolio-sable-xi-89.vercel.app/">
   <img src="https://img.shields.io/badge/%E2%9A%A1%20LIVE%20SHOWCASE-PORTFOLIO%20%F0%9F%9A%80-000000?style=for-the-badge&labelColor=555555" alt="Portfolio" />
 </a>
 
@@ -76,7 +76,6 @@ I'm a Computer Science student at **Maharaja Surajmal Institute of Technology** 
 
 ## 🧠 AI/ML Expertise
 
-<!-- Set the Proficiency column to your honest level -->
 | Domain | Proficiency | Details |
 |---|---|---|
 | **LLMs & Generative AI** | Intermediate | Red teaming of LLMs at Bynd, and retrieval-backed assistants built on embeddings and FastAPI. |
@@ -104,9 +103,13 @@ I'm a Computer Science student at **Maharaja Surajmal Institute of Technology** 
 <summary><b>🎤 InterviewGPT</b></summary>
 <br/>
 
-- **What it does:** An AI-powered interview practice application.
-- **Under the hood:** A Node/Express API that talks to a separate Python FastAPI AI service.
-- **Stack:** Node.js, Express, Python, FastAPI
+- **What it does:**
+- Built a full-stack platform supporting standard and resume-based personalized voice based mock interviews 
+• Integrated the Google Gemini API to analyze PDF/DOCX resumes and generate context-aware technical and 
+behavioral questions 
+• Developed REST APIs in Node.js and FastAPI with JWT authentication and MongoDB persistence 
+• Integrated Vapi Voice AI for real-time voice interviews; deployed services on Vercel and Render 
+- **Stack:** Next.js,Typescript,Node.js, Express, Python,MongoDB, Gemini API, FastAPI,Vapi
 
 🔗 [View repository](https://github.com/KrishikaThapar-24/InterviewGPT)
 
@@ -115,24 +118,27 @@ I'm a Computer Science student at **Maharaja Surajmal Institute of Technology** 
 ---
 
 ## 💼 Experience
+### LLM Red Teaming @ Bynd
+
+**June 2026 — August 2026**
+
+• Developed an LLM red teaming pipeline implementing PEZ, GBDA, DAN and AIM jailbreaks on the HarmBench framework, with a custom vLLM-integrated scorer and prompt converters 
+• Cut safety evaluation latency by up to 5x through vLLM integration and bulk prompt processing 
+• Curated a multi-category harm dataset (hate speech, regulated substances, sexual content, socio-political issues, 
+self-harm, violence and crime) for model safety evaluation
+
+`LLM Evaluation` `Red Teaming` `AI Safety`
 
 ### ML Research Intern @ IIT Delhi
 
 **June 2025 — August 2025**
 
-- Worked on machine learning models for bearing fault classification.
-- Trained and evaluated classifiers on fault data. <!-- add a result or metric here, e.g. accuracy -->
-
+• Built an end-to-end pipeline (data preprocessing, model training, evaluation) to classify bearing conditions as 
+healthy or faulty from vibration signal data 
+• Trained and compared Logistic Regression, SVM and Random Forest models 
+• Achieved 90% accuracy after hyperparameter tuning
 `Python` `Machine Learning` `Classification` `Research`
 
-### LLM Red Teaming @ Bynd
-
-**<!-- add dates -->**
-
-- Red teamed large language models to probe for unsafe or unreliable behaviour.
-- <!-- add one concrete outcome -->
-
-`LLM Evaluation` `Red Teaming` `AI Safety`
 
 ---
 
@@ -154,15 +160,6 @@ I'm a Computer Science student at **Maharaja Surajmal Institute of Technology** 
 
 -->
 
----
-
-## 💻 Current Focus
-
-<div align="center">
-<img src="./terminal-focus.svg" alt="Current focus" width="90%" />
-</div>
-
----
 
 <h3 align="center">Thought of the Day 💭</h3>
 
