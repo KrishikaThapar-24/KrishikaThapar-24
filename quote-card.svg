@@ -1,9 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="620" height="210" viewBox="0 0 620 210" role="img" aria-label="Thought of the day">
-  <rect x="1" y="1" width="618" height="208" rx="12" fill="#240a2a" stroke="#d8b4fe" stroke-opacity="0.8"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="180" viewBox="0 0 620 180" role="img" aria-label="Thought of the day">
+  <rect x="1" y="1" width="618" height="178" rx="12" fill="#240a2a" stroke="#d8b4fe" stroke-opacity="0.8"/>
   <text x="24" y="58" font-family="Georgia, serif" font-size="60" fill="#d946a8" opacity="0.85">“</text>
-  <text x="60" y="70" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="600" fill="#ffffff">The only way to do great work is to love</text>
-  <text x="60" y="100" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="600" fill="#ffffff">what you do.</text>
-  <text x="594" y="148" text-anchor="end" font-family="Georgia, serif" font-size="60" fill="#d946a8" opacity="0.85">”</text>
-  <rect x="34" y="160" width="30" height="3" fill="#d946a8"/>
-  <text x="34" y="186" font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-style="italic" fill="#fde68a">Steve Jobs</text>
+  <text x="60" y="70" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="600" fill="#ffffff">Make it work, make it right, make it fast.</text>
+  <text x="594" y="118" text-anchor="end" font-family="Georgia, serif" font-size="60" fill="#d946a8" opacity="0.85">”</text>
+  <rect x="34" y="130" width="30" height="3" fill="#d946a8"/>
+  <text x="34" y="156" font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-style="italic" fill="#fde68a">Kent Beck</text>
 </svg>
