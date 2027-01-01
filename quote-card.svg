@@ -1,9 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="620" height="210" viewBox="0 0 620 210" role="img" aria-label="Thought of the day">
-  <rect x="1" y="1" width="618" height="208" rx="12" fill="#240a2a" stroke="#d8b4fe" stroke-opacity="0.8"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="240" viewBox="0 0 620 240" role="img" aria-label="Thought of the day">
+  <rect x="1" y="1" width="618" height="238" rx="12" fill="#240a2a" stroke="#d8b4fe" stroke-opacity="0.8"/>
   <text x="24" y="58" font-family="Georgia, serif" font-size="60" fill="#d946a8" opacity="0.85">“</text>
-  <text x="60" y="70" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="600" fill="#ffffff">Premature optimization is the root of all</text>
-  <text x="60" y="100" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="600" fill="#ffffff">evil.</text>
-  <text x="594" y="148" text-anchor="end" font-family="Georgia, serif" font-size="60" fill="#d946a8" opacity="0.85">”</text>
-  <rect x="34" y="160" width="30" height="3" fill="#d946a8"/>
-  <text x="34" y="186" font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-style="italic" fill="#fde68a">Donald Knuth</text>
+  <text x="60" y="70" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="600" fill="#ffffff">Programs must be written for people to read,</text>
+  <text x="60" y="100" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="600" fill="#ffffff">and only incidentally for machines to</text>
+  <text x="60" y="130" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="600" fill="#ffffff">execute.</text>
+  <text x="594" y="178" text-anchor="end" font-family="Georgia, serif" font-size="60" fill="#d946a8" opacity="0.85">”</text>
+  <rect x="34" y="190" width="30" height="3" fill="#d946a8"/>
+  <text x="34" y="216" font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-style="italic" fill="#fde68a">Harold Abelson</text>
 </svg>
